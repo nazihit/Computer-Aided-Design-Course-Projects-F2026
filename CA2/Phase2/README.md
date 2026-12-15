@@ -4,6 +4,8 @@
 
 The [controller](rtl/controller.v) schedules reads from two SRAMs, coordinates the buffer banks and sequences the two fully connected layers. The [top-level bench](rtl/tb_accel_top.v) writes the hidden values, logits, cycle count and predicted digit.
 
+[Assignment](Assignment.pdf) · [Cell analysis](report.md) · [Results](results/)
+
 **Skills practiced**  
 SRAM scheduling · Structural RTL · End-to-end inference testing
 

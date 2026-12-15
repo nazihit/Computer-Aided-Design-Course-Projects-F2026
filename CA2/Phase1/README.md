@@ -4,6 +4,8 @@
 
 The [adder](adder/) orders operands, aligns significands, adds or subtracts and normalizes the result. The [multiplier](multiplier/) constructs partial products. The [buffer](buffer/) alternates two register banks so a producer and consumer can access different banks.
 
+[Assignment](Assignment.pdf) · [Results](results/)
+
 **Skills practiced**  
 Significand alignment · Partial products · Ping-pong buffering
 

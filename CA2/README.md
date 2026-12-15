@@ -4,6 +4,8 @@
 
 The second accelerator project rebuilds the FP16 datapath from a small set of combinational and sequential cells. It separates block verification from the larger control and memory problem.
 
+[Phase 1](Phase1/) · [Phase 2](Phase2/)
+
 **Skills practiced**  
 Structural Verilog · Floating-point arithmetic · Cell counting · Integration testing
 

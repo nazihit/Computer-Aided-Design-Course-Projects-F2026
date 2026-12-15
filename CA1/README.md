@@ -4,6 +4,8 @@
 
 This Verilog design computes ten scores for a 28×28 grayscale digit. A fully connected layer maps 784 inputs to eight hidden activations, ReLU clips the negative values, and a second layer produces ten logits. Both layers share a multiplier and adder. The controller overlaps data movement and computation through two alternating buffer banks.
 
+[Assignment](Assignment.pdf) · [Specification](Specification.pdf) · [Results](results/) · [Design notes](design/)
+
 **Skills practiced**  
 FP16 inference · RTL scheduling · SRAM packing · Double buffering
 

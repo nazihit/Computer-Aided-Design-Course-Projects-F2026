@@ -4,13 +4,13 @@
 
 Three team projects explore how to implement and test digital systems. The first two build successive versions of a neural network accelerator. The third uses assembly programs and architectural snapshots to isolate faults in a pipelined processor.
 
-## Projects
+## Computer assignments
 
-| Project | What it does | Key skills |
+| Assignment | Focus | Materials |
 | --- | --- | --- |
-| [CA1 · FP16 inference accelerator](CA1/) | Share one adder and one multiplier across two layers of a handwritten digit classifier. | FP16 inference, RTL scheduling |
-| [CA2 · Structural arithmetic and buffers](CA2/) | Build arithmetic units from logic cells, then integrate them into a digit classifier. | Structural Verilog, Floating-point arithmetic |
-| [CA3 · MIPS pipeline verification](https://github.com/nazihit/MIPS-Pipeline-Verification) | Use 19 assembly programs to locate six faults and check the corrected processor. | Directed testing, MIPS assembly |
+| [CA1 · FP16 inference accelerator](CA1/) | Share one adder and one multiplier across two layers of a handwritten digit classifier. | [Assignment](CA1/Assignment.pdf) · [Specification](CA1/Specification.pdf) · [Design notes](CA1/design/) |
+| [CA2 · Structural arithmetic and buffers](CA2/) | Build arithmetic units from logic cells, then integrate them into a digit classifier. | [Phase 1](CA2/Phase1/) · [Phase 2](CA2/Phase2/) |
+| [CA3 · MIPS pipeline verification](CA3/) | Use 19 assembly programs to locate six faults and check the corrected processor. | [Phase 1](CA3/Phase1/) · [Phase 2](CA3/Phase2/) |
 
 ## Where to start
 
@@ -18,4 +18,4 @@ The [first accelerator](CA1/) produces ten scores in **6,456 cycles** for the su
 
 ## Running the examples
 
-Use Python 3 and Icarus Verilog for the first accelerator. The [pipeline regression suite](https://github.com/nazihit/MIPS-Pipeline-Verification/tree/main/Phase2) includes the original ModelSim and Questa automation.
+Use Python 3 and Icarus Verilog for the first accelerator. The [pipeline regression suite](CA3/Phase2/) includes the original ModelSim and Questa automation.
