@@ -1,7 +1,9 @@
-# Keep the language summary focused on the project implementations.
+*.mem -diff
 *.v linguist-language=Verilog
 *.sv linguist-language=SystemVerilog
-*.m linguist-language=MATLAB
-*.mem -diff
-*.sh text eol=lf
-*.pl text eol=lf
+
+# Preserve original course files, including CRLF in the Windows instrumentation.
+**/Description/CellCounters/* -text -whitespace
+**/Description/Starter/* -text -whitespace
+**/Report/Results/DebugTraces/* -text -diff
+**/Report/Snapshots/**/*.txt -text -diff

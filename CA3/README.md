@@ -6,17 +6,16 @@ Nineteen short assembly programs test one behavior at a time. Each test specifie
 
 [Phase 1](Phase1/) · [Phase 2](Phase2/)
 
-**Skills practiced**  
-Directed testing · MIPS assembly · Pipeline hazards · Regression testing
+**Skills practiced** · Directed testing · MIPS assembly · Pipeline hazards · Regression testing
 
 | RTL revision | Matching snapshots |
 | --- | ---: |
-| [Before debugging](Phase2/Code_before_debug/) | 13 / 19 |
-| [After debugging](Phase2/Code_after_debug/) | 19 / 19 |
+| [Before debugging](Phase2/Source/Code_before_debug/) | 13 / 19 |
+| [After debugging](Phase2/Source/Code_after_debug/) | 19 / 19 |
 
-[Phase 1](Phase1/) records the observations made against the supplied opaque design. [Phase 2](Phase2/) includes readable RTL for both revisions, the [assembler](Phase2/tools/Assembler.py) and the [test suite](Phase2/tests/all%20tests/).
+[Phase 1](Phase1/) records the observations made against the supplied opaque design. [Phase 2](Phase2/) includes readable RTL for both revisions, the [assembler](Phase2/Source/tools/Assembler.py) and the [test suite](Phase2/Source/tests/all%20tests/).
 
-For a compact example, inspect [the load-to-zero test](Phase2/tests/all%20tests/t07_load_to_zero/t07_load_to_zero.s). A load targeting register zero must not create a value that a later instruction can consume through forwarding.
+For a compact example, inspect [the load-to-zero test](Phase2/Source/tests/all%20tests/t07_load_to_zero/t07_load_to_zero.s). A load targeting register zero must not create a value that a later instruction can consume through forwarding.
 
 ## Reproduce a failure
 

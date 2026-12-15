@@ -1,15 +1,11 @@
-# Local environments and editors
-.venv/
-__pycache__/
-*.py[cod]
-.ipynb_checkpoints/
+# Editor and local environment files
 .DS_Store
 .vscode/
 .idea/
 *.bak
 *.asv
 
-# Compiler and simulator output
+# Local build and simulation output
 build/
 *.o
 *.d
@@ -17,16 +13,20 @@ build/
 *.vvp
 *.vcd
 *.wlf
-*.qdb
-*.rpt
 work/
 transcript
 db/
 incremental_db/
 output_files/
 simulation/
-debug_out/
-/**/rtl/sram_*.mem
-/**/rtl/*_out.mem
-/**/rtl/*_out.txt
-/CA2/Phase2/reference/sram_*.mem
+__pycache__/
+*.pyc
+**/rtl/sram_*.mem
+**/rtl/*_out.mem
+**/rtl/*_out.txt
+**/reference/sram_*.mem
+**/reference/debug_out/
+**/reference/*_out.txt
+/CA3/Phase1/Source/example.mem
+/CA3/Phase2/Source/tests/all tests/t*/data50.mem
+/CA3/Phase2/Source/tests/all tests/t*/actual_*.txt

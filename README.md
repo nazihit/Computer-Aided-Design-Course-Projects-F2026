@@ -8,9 +8,13 @@ Three team projects explore how to implement and test digital systems. The first
 
 | Assignment | Focus | Materials |
 | --- | --- | --- |
-| [CA1 · FP16 inference accelerator](CA1/) | Share one adder and one multiplier across two layers of a handwritten digit classifier. | [Assignment](CA1/Assignment.pdf) · [Specification](CA1/Specification.pdf) · [Design notes](CA1/design/) |
+| [CA1 · FP16 inference accelerator](CA1/) | Share one adder and one multiplier across two layers of a handwritten digit classifier. | [Assignment](CA1/Description/CA1-Assignment.pdf) · [Specification](CA1/Description/CA1-Specification.pdf) · [Design notes](CA1/Report/Design/) |
 | [CA2 · Structural arithmetic and buffers](CA2/) | Build arithmetic units from logic cells, then integrate them into a digit classifier. | [Phase 1](CA2/Phase1/) · [Phase 2](CA2/Phase2/) |
 | [CA3 · MIPS pipeline verification](CA3/) | Use 19 assembly programs to locate six faults and check the corrected processor. | [Phase 1](CA3/Phase1/) · [Phase 2](CA3/Phase2/) |
+
+## Reading the projects
+
+Open each phase separately. `Source` contains the runnable design and its test inputs. `Description` contains the brief and any starter files. `Report` collects the analysis and recorded outputs.
 
 ## Where to start
 
